@@ -14,11 +14,11 @@ x install otel-tui
 
 ## Code insight
 
-Total: **10,848** lines of code across **90** files in the top 5 languages.
+Total: **10,971** lines of code across **90** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 10,477 | 685 | 1,720 | 83 |
+| Go | 10,600 | 690 | 1,749 | 83 |
 | Pan | 130 | 0 | 0 | 1 |
 | Json | 97 | 0 | 0 | 1 |
 | Nix | 66 | 0 | 2 | 2 |
@@ -32,27 +32,27 @@ Total: **10,848** lines of code across **90** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.6` (2026-11-21)
-- **Last commit**: 2026-11-22
+- **Last commit**: 2026-11-29
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,140 · **Forks**: 36 · **Open issues**: 98 · **Contributors**: 14
+- **Stars**: 1,142 · **Forks**: 36 · **Open issues**: 99 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 53 · **Merged PRs**: 316 · **Open PRs**: 3 · **Closed issues**: 75 · **Open issues**: 23 · **Commits**: 779
+- **Releases**: 53 · **Merged PRs**: 318 · **Open PRs**: 2 · **Closed issues**: 77 · **Open issues**: 22 · **Commits**: 787
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 12 | 2 | 4 | 1 | 14 |
-| last60d | 2026-09-29 | 1 | 15 | 2 | 4 | 1 | 17 |
-| 90d | 2026-08-30 | 2 | 26 | 2 | 4 | 1 | 30 |
-| last180d | 2026-06-01 | 3 | 42 | 2 | 4 | 1 | 52 |
-| 360d | 2025-12-03 | 10 | 101 | 2 | 8 | 3 | 122 |
-| last720d | 2024-12-08 | 32 | 246 | 3 | 34 | 14 | 589 |
+| 30d | 2026-10-30 | 1 | 14 | 1 | 5 | 1 | 0 |
+| last60d | 2026-09-30 | 1 | 17 | 1 | 5 | 1 | 0 |
+| 90d | 2026-08-31 | 2 | 27 | 1 | 5 | 1 | 0 |
+| last180d | 2026-06-02 | 3 | 44 | 1 | 5 | 1 | 0 |
+| 360d | 2025-12-04 | 10 | 103 | 1 | 9 | 3 | 0 |
+| last720d | 2024-12-09 | 32 | 246 | 2 | 35 | 14 | 597 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for otel-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T09:15:08Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:11:38Z._
