@@ -37,22 +37,22 @@ x install otel-tui
 
 ## 流行度
 
-- **Star**: 1,142 · **Fork**: 36 · **开放 issue**: 99 · **贡献者**: 15
+- **Star**: 1,143 · **Fork**: 36 · **开放 issue**: 99 · **贡献者**: 15
 
 ## 累计统计
 
-- **发布数**: 53 · **已合并 PR**: 318 · **开放 PR**: 2 · **已关闭 issue**: 77 · **开放 issue**: 22 · **提交数**: 787
+- **发布数**: 53 · **已合并 PR**: 318 · **开放 PR**: 3 · **已关闭 issue**: 77 · **开放 issue**: 22 · **提交数**: 787
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 14 | 1 | 5 | 1 | 19 |
-| last60d | 2026-10-01 | 1 | 17 | 1 | 5 | 1 | 22 |
-| 90d | 2026-09-01 | 2 | 27 | 1 | 5 | 1 | 34 |
-| last180d | 2026-06-03 | 3 | 44 | 1 | 5 | 1 | 57 |
-| 360d | 2025-12-05 | 10 | 101 | 1 | 9 | 3 | 121 |
-| last720d | 2024-12-10 | 32 | 246 | 2 | 35 | 14 | 596 |
+| 30d | 2026-11-01 | 1 | 13 | 2 | 5 | 1 | 19 |
+| last60d | 2026-10-02 | 1 | 17 | 2 | 5 | 1 | 22 |
+| 90d | 2026-09-02 | 2 | 27 | 2 | 5 | 1 | 34 |
+| last180d | 2026-06-04 | 3 | 44 | 2 | 5 | 1 | 57 |
+| 360d | 2025-12-06 | 10 | 101 | 2 | 9 | 3 | 121 |
+| last720d | 2024-12-11 | 32 | 246 | 3 | 35 | 14 | 593 |
 
 ## Release 资产
 
@@ -66,6 +66,15 @@ x install otel-tui
 | [otel-tui_Windows_arm64.zip](https://github.com/ymtdzzz/otel-tui/releases/download/v0.7.6/otel-tui_Windows_arm64.zip) | 30.9 MiB | `native/win/arm64` |
 | [otel-tui_Windows_x86_64.zip](https://github.com/ymtdzzz/otel-tui/releases/download/v0.7.6/otel-tui_Windows_x86_64.zip) | 35.2 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/otel-tui) 上共有 **6** 个发行版报告此项目。**2** 个 ✅ 已是最新上游版本，**3** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.7.6` | ✅ latest |
+| Nix unstable | `0.7.6` | ✅ latest |
+
 ## 改进这些数据
 
 otel-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `otel-tui` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -75,4 +84,4 @@ otel-tui 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:03:41Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:06:43Z._
