@@ -50,9 +50,9 @@
 - repo: nix_unstable
   srcname: otel-tui
   visiblename: otel-tui
-  version: 0.7.5
+  version: 0.7.6
   origversion: null
-  status: outdated
+  status: newest
   summary: Terminal OpenTelemetry viewer inspired by otel-desktop-viewer
   maintainers:
     - kristoffer.pbs@gmail.com
