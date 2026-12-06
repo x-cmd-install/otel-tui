@@ -37,7 +37,7 @@ Total: **10,971** lines of code across **90** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,141 · **Forks**: 36 · **Open issues**: 99 · **Contributors**: 15
+- **Stars**: 1,142 · **Forks**: 36 · **Open issues**: 99 · **Contributors**: 15
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **10,971** lines of code across **90** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 1 | 13 | 2 | 5 | 1 | 19 |
-| last60d | 2026-10-06 | 1 | 16 | 2 | 5 | 1 | 22 |
-| 90d | 2026-09-06 | 2 | 27 | 2 | 5 | 1 | 34 |
-| last180d | 2026-06-08 | 3 | 43 | 2 | 5 | 1 | 57 |
-| 360d | 2025-12-10 | 9 | 97 | 2 | 9 | 3 | 121 |
-| last720d | 2024-12-15 | 32 | 246 | 3 | 34 | 13 | 593 |
+| 30d | 2026-11-06 | 1 | 13 | 2 | 5 | 1 | 0 |
+| last60d | 2026-10-07 | 1 | 16 | 2 | 5 | 1 | 0 |
+| 90d | 2026-09-07 | 2 | 26 | 2 | 5 | 1 | 0 |
+| last180d | 2026-06-09 | 3 | 43 | 2 | 5 | 1 | 0 |
+| 360d | 2025-12-11 | 9 | 94 | 2 | 9 | 3 | 0 |
+| last720d | 2024-12-16 | 32 | 245 | 3 | 34 | 13 | 593 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for otel-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:33:56Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:22:03Z._
