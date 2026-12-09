@@ -47,6 +47,17 @@
     - kristoffer.pbs@gmail.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: otel-tui
+  visiblename: otel-tui
+  version: 0.7.6
+  origversion: null
+  status: newest
+  summary: Terminal OpenTelemetry viewer inspired by otel-desktop-viewer
+  maintainers:
+    - kristoffer.pbs@gmail.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: otel-tui
   visiblename: otel-tui
