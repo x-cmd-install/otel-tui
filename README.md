@@ -14,11 +14,11 @@ x install otel-tui
 
 ## Code insight
 
-Total: **10,971** lines of code across **90** files in the top 5 languages.
+Total: **11,498** lines of code across **94** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 10,600 | 690 | 1,749 | 83 |
+| Go | 11,127 | 731 | 1,846 | 87 |
 | Pan | 130 | 0 | 0 | 1 |
 | Json | 97 | 0 | 0 | 1 |
 | Nix | 66 | 0 | 2 | 2 |
@@ -32,27 +32,27 @@ Total: **10,971** lines of code across **90** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.6` (2026-11-21)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-10
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,142 · **Forks**: 36 · **Open issues**: 99 · **Contributors**: 15
+- **Stars**: 1,143 · **Forks**: 36 · **Open issues**: 99 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 53 · **Merged PRs**: 318 · **Open PRs**: 3 · **Closed issues**: 77 · **Open issues**: 22 · **Commits**: 787
+- **Releases**: 53 · **Merged PRs**: 319 · **Open PRs**: 2 · **Closed issues**: 79 · **Open issues**: 20 · **Commits**: 792
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 13 | 2 | 5 | 1 | 15 |
-| last60d | 2026-10-10 | 1 | 16 | 2 | 5 | 1 | 21 |
-| 90d | 2026-09-10 | 2 | 25 | 2 | 5 | 1 | 28 |
-| last180d | 2026-06-12 | 3 | 43 | 2 | 5 | 1 | 51 |
-| 360d | 2025-12-14 | 8 | 94 | 2 | 9 | 2 | 116 |
-| last720d | 2024-12-19 | 31 | 245 | 3 | 33 | 13 | 587 |
+| 30d | 2026-11-10 | 1 | 14 | 1 | 5 | 1 | 19 |
+| last60d | 2026-10-11 | 1 | 16 | 1 | 5 | 1 | 25 |
+| 90d | 2026-09-11 | 2 | 26 | 1 | 5 | 1 | 32 |
+| last180d | 2026-06-13 | 3 | 44 | 1 | 5 | 1 | 55 |
+| 360d | 2025-12-15 | 8 | 93 | 1 | 9 | 2 | 120 |
+| last720d | 2024-12-20 | 31 | 246 | 2 | 35 | 11 | 592 |
 
 ## Release assets
 
@@ -66,15 +66,6 @@ Total: **10,971** lines of code across **90** files in the top 5 languages.
 | [otel-tui_Windows_arm64.zip](https://github.com/ymtdzzz/otel-tui/releases/download/v0.7.6/otel-tui_Windows_arm64.zip) | 30.9 MiB | `native/win/arm64` |
 | [otel-tui_Windows_x86_64.zip](https://github.com/ymtdzzz/otel-tui/releases/download/v0.7.6/otel-tui_Windows_x86_64.zip) | 35.2 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/otel-tui). **3** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.7.6` | ✅ latest |
-| Nix unstable | `0.7.6` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for otel-tui lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `otel-tui` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +75,4 @@ Install metadata for otel-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:46:04Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:31:56Z._
