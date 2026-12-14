@@ -32,27 +32,27 @@ Total: **11,498** lines of code across **94** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.6` (2026-11-21)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-14
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 1,143 · **Forks**: 36 · **Open issues**: 99 · **Contributors**: 15
+- **Stars**: 1,144 · **Forks**: 36 · **Open issues**: 99 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 53 · **Merged PRs**: 319 · **Open PRs**: 4 · **Closed issues**: 79 · **Open issues**: 20 · **Commits**: 792
+- **Releases**: 53 · **Merged PRs**: 320 · **Open PRs**: 3 · **Closed issues**: 79 · **Open issues**: 20 · **Commits**: 794
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 11 | 3 | 2 | 1 | 18 |
-| last60d | 2026-10-14 | 1 | 16 | 3 | 5 | 1 | 24 |
-| 90d | 2026-09-14 | 1 | 22 | 3 | 5 | 1 | 31 |
-| last180d | 2026-06-16 | 3 | 42 | 3 | 5 | 1 | 52 |
-| 360d | 2025-12-18 | 8 | 93 | 3 | 9 | 2 | 116 |
-| last720d | 2024-12-23 | 30 | 241 | 4 | 35 | 11 | 584 |
+| 30d | 2026-11-14 | 1 | 12 | 2 | 2 | 1 | 19 |
+| last60d | 2026-10-15 | 1 | 17 | 2 | 5 | 1 | 25 |
+| 90d | 2026-09-15 | 1 | 23 | 2 | 5 | 1 | 32 |
+| last180d | 2026-06-17 | 3 | 43 | 2 | 5 | 1 | 53 |
+| 360d | 2025-12-19 | 8 | 94 | 2 | 9 | 2 | 117 |
+| last720d | 2024-12-24 | 30 | 242 | 3 | 35 | 11 | 582 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for otel-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:05:22Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T16:02:14Z._
