@@ -14,11 +14,11 @@ x install otel-tui
 
 ## Code insight
 
-Total: **11,498** lines of code across **94** files in the top 5 languages.
+Total: **11,708** lines of code across **96** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 11,127 | 731 | 1,846 | 87 |
+| Go | 11,337 | 749 | 1,860 | 89 |
 | Pan | 130 | 0 | 0 | 1 |
 | Json | 97 | 0 | 0 | 1 |
 | Nix | 66 | 0 | 2 | 2 |
@@ -32,7 +32,7 @@ Total: **11,498** lines of code across **94** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.7.6` (2026-11-21)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-18
 - **Assets in release**: 7
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **11,498** lines of code across **94** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 53 · **Merged PRs**: 320 · **Open PRs**: 3 · **Closed issues**: 79 · **Open issues**: 20 · **Commits**: 794
+- **Releases**: 53 · **Merged PRs**: 321 · **Open PRs**: 2 · **Closed issues**: 80 · **Open issues**: 19 · **Commits**: 799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 11 | 2 | 2 | 1 | 19 |
-| last60d | 2026-10-19 | 1 | 16 | 2 | 5 | 1 | 25 |
-| 90d | 2026-09-19 | 1 | 23 | 2 | 5 | 1 | 32 |
-| last180d | 2026-06-21 | 3 | 43 | 2 | 5 | 1 | 53 |
-| 360d | 2025-12-23 | 8 | 91 | 2 | 9 | 2 | 117 |
-| last720d | 2024-12-28 | 30 | 242 | 3 | 35 | 11 | 582 |
+| 30d | 2026-11-19 | 1 | 12 | 1 | 2 | 1 | 22 |
+| last60d | 2026-10-20 | 1 | 17 | 1 | 5 | 1 | 28 |
+| 90d | 2026-09-20 | 1 | 24 | 1 | 5 | 1 | 35 |
+| last180d | 2026-06-22 | 3 | 43 | 1 | 5 | 1 | 56 |
+| 360d | 2025-12-24 | 8 | 92 | 1 | 9 | 2 | 120 |
+| last720d | 2024-12-29 | 30 | 243 | 2 | 36 | 10 | 587 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for otel-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:27:58Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:23:11Z._
