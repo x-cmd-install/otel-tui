@@ -41,18 +41,18 @@ Total: **11,708** lines of code across **96** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 53 · **Merged PRs**: 321 · **Open PRs**: 2 · **Closed issues**: 80 · **Open issues**: 19 · **Commits**: 799
+- **Releases**: 53 · **Merged PRs**: 321 · **Open PRs**: 3 · **Closed issues**: 80 · **Open issues**: 19 · **Commits**: 799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 12 | 1 | 2 | 1 | 22 |
-| last60d | 2026-10-20 | 1 | 17 | 1 | 5 | 1 | 28 |
-| 90d | 2026-09-20 | 1 | 24 | 1 | 5 | 1 | 35 |
-| last180d | 2026-06-22 | 3 | 43 | 1 | 5 | 1 | 56 |
-| 360d | 2025-12-24 | 8 | 92 | 1 | 9 | 2 | 120 |
-| last720d | 2024-12-29 | 30 | 243 | 2 | 36 | 10 | 587 |
+| 30d | 2026-11-20 | 1 | 12 | 2 | 2 | 1 | 22 |
+| last60d | 2026-10-21 | 1 | 17 | 2 | 5 | 1 | 28 |
+| 90d | 2026-09-21 | 1 | 20 | 2 | 5 | 1 | 35 |
+| last180d | 2026-06-23 | 3 | 43 | 2 | 5 | 1 | 56 |
+| 360d | 2025-12-25 | 8 | 92 | 2 | 9 | 2 | 120 |
+| last720d | 2024-12-30 | 30 | 243 | 3 | 36 | 10 | 587 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for otel-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:23:11Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:51:20Z._
