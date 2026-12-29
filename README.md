@@ -47,12 +47,12 @@ Total: **11,708** lines of code across **96** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 4 | 2 | 0 | 1 | 5 |
-| last60d | 2026-10-29 | 1 | 18 | 2 | 5 | 1 | 28 |
-| 90d | 2026-09-29 | 1 | 21 | 2 | 5 | 1 | 31 |
-| last180d | 2026-07-01 | 3 | 42 | 2 | 5 | 1 | 55 |
-| 360d | 2026-01-02 | 8 | 92 | 2 | 9 | 2 | 111 |
-| last720d | 2025-01-07 | 30 | 243 | 3 | 36 | 10 | 587 |
+| 30d | 2026-11-29 | 0 | 3 | 2 | 0 | 0 | 0 |
+| last60d | 2026-10-30 | 1 | 18 | 2 | 5 | 1 | 0 |
+| 90d | 2026-09-30 | 1 | 21 | 2 | 5 | 1 | 0 |
+| last180d | 2026-07-02 | 3 | 42 | 2 | 5 | 1 | 0 |
+| 360d | 2026-01-03 | 8 | 92 | 2 | 9 | 2 | 0 |
+| last720d | 2025-01-08 | 30 | 243 | 3 | 36 | 10 | 587 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for otel-tui lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:40:20Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T08:07:50Z._
